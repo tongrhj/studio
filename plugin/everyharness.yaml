@@ -1,0 +1,17 @@
+name: agent-studio
+version: 0.1.0
+description: User-authored workflows, tasks, teams, and recursive orchestration inside native coding agents.
+bootstrap: none
+components:
+  skills: skills
+harnesses:
+  exclude:
+    - cursor
+    - devin
+    - kimi
+    - gemini
+    - opencode
+    - hermes
+    - muse
+    - agent-plugins-1.0
+    - agents-marketplace

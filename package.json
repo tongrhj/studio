@@ -1,0 +1,31 @@
+{
+  "name": "agent-studio-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portable workflow primitives for native coding agents.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "generate": "everyharness generate --dir plugin && node scripts/normalize-generated.mjs plugin && node scripts/generate-adapters.mjs",
+    "check:generated": "node scripts/check-generated.mjs && node scripts/generate-adapters.mjs --check",
+    "lint:markdown": "markdownlint-cli2",
+    "lint:skills": "node scripts/lint-skills.mjs",
+    "lint": "npm run lint:markdown && npm run lint:skills",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run lint && npm run check:generated && npm test",
+    "studio": "node tools/studio.mjs"
+  },
+  "devDependencies": {
+    "everyharness": "1.0.0",
+    "markdownlint-cli2": "0.24.2",
+    "yaml": "2.9.1"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "overrides": {
+    "katex": "0.18.2"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "progressIntervalSeconds": 1800,
+  "adapters": {
+    "codex": { "binary": "codex", "stream": "codex", "nativeGoal": true },
+    "claude-code": { "binary": "claude", "stream": "claude-code", "nativeGoal": false }
+  }
+}

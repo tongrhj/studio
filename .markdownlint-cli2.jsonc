@@ -1,0 +1,5 @@
+{
+  "globs": ["README.md", "model/**/*.md", "plugin/skills/**/*.md", "docs/**/*.md"],
+  "ignores": ["node_modules/**", "evals/work/**", ".cache/**"],
+  "config": { "default": true, "MD013": false, "MD024": { "siblings_only": true }, "MD060": false }
+}

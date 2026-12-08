@@ -1,0 +1,7 @@
+{
+  "entry": { "lines": 160, "words": 900, "bytes": 12000 },
+  "reference": { "lines": 200, "words": 1400, "bytes": 18000 },
+  "description": { "characters": 360, "prefix": "Use when" },
+  "router": { "name": "studio", "lines": 100, "words": 600, "bytes": 9000 },
+  "note": "Project defaults, measured against upstream practice. Change these limits to suit your project. They are not universal skill-writing laws."
+}

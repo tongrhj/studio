@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "tool": "everyharness@1.0.0",
+  "files": {
+    ".claude-plugin/marketplace.json": {
+      "sha256": "5ba9554261fc1099efb242abf43df3f98f6a6b36118f63a9b0bcec3732a8940b"
+    },
+    ".claude-plugin/plugin.json": {
+      "sha256": "dbfa620c3c591beeea1416dfaccf51f30147533a3d53ee136937aff96f9cc1ce"
+    },
+    ".codex-plugin/plugin.json": {
+      "sha256": "d7bc0ca7c0dc7ddd716568e68ef53e0c4d81942582838f76ad12c38c182afa8f"
+    },
+    ".pi/extensions/agent-studio.ts": {
+      "sha256": "109e39a5f6dbdfc6a2a796926773eb7634460d95f2e42da35204fa3c5ea26f67"
+    },
+    "docs/install/claude-code.md": {
+      "sha256": "d43bffe4b825cf0f0dc65b391623e4c6877f1f1f31ee8965814809742adc4d92"
+    },
+    "docs/install/codex.md": {
+      "sha256": "e2db4ee3516e828ad457757cc889b3c1d29881ce46d9fa26bf3174ba3458d3b5"
+    },
+    "docs/install/pi.md": {
+      "sha256": "7f60839c49febb9e005e3b77bc415ee67f87c25f813be66f168526dbfe5a6aa1"
+    },
+    "docs/support-matrix.md": {
+      "sha256": "e60d76dfe03559f12d7d931bb7d1262a3d8e05974b41d1bf0cad140d0b645993"
+    },
+    "package.json": {
+      "sha256": "9809c2ab0a1142313ddfaf8b325bb013bb3ac4bf23d1441e8b42a1aecf0ce820"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+version: 1
+purpose: Shared language for organizing work among native coding agents.
+primitives:
+  step:
+    meaning: A bounded piece of work inside a workflow.
+    implementation: Any user-chosen instructions, skills, scripts, tools, judgment, or delegation.
+  workflow:
+    meaning: A reusable way to accomplish part of a task.
+    steps: { minimum: 1, maximum: unbounded }
+    execution: A distinct occurrence with its own identity, inputs, definition revision, and results.
+  task:
+    meaning: An intended outcome with user-defined completion conditions.
+    workflows: { minimum: 1, maximum: unbounded }
+  agent:
+    meaning: An available coding agent using its native environment and permissions.
+    membership: Fluid; capabilities and current context guide assignment.
+  team:
+    meaning: Coding agents responsible for completing a task.
+    agents: { minimum: 1, maximum: unbounded }
+    leader: Optional orchestration responsibility held by a member.
+  orchestrator:
+    meaning: An ordinary coding agent responsible for tracking progress and nudging work toward completion.
+    teams: { minimum: 1, maximum: unbounded }
+    orchestrators: { minimum: 0, maximum: unbounded }
+freedom:
+  - Users choose step content, ordering, parallelism, assignments, and completion conditions.
+  - Users choose ownership, evidence, recovery, records, and review practices.
+  - Skills propose editable conventions; no runtime enforces a workflow state machine.
+  - A one-agent team and a one-step workflow are useful instances of the same model.
+  - Ordinary native commands, streaming, chat, approvals, and tool capabilities remain the execution environment.
+execution_support:
+  meaning: Resources and observations help execute the model; they are not new workflow primitives.
+  identity:
+    - taskId
+    - workflowExecutionId
+    - stepId
+    - agentId
+  tools:
+    agent-seat:
+      meaning: Admit or release a native client process without creating, closing, or reassigning the task.
+      owner: Execution host
+      evidence: Resident client, verified idleness, durable resume binding.
+    command-capacity:
+      meaning: Admit machine-intensive work for a step, independently of its agent seat.
+      owner: Execution host
+      evidence: Queued, admitted, or not run; admission is not verification.
+      operations: [verify-candidate, test-slice, test-suite, build-package]
+    route-report:
+      meaning: Decide whether a typed execution observation needs an orchestrator turn.
+      owner: Orchestrator host
+      evidence: Host facts, not a second model interpreting a status update.
+  invariants:
+    - An agent session is disposable; task identity and execution evidence survive it.
+    - Resource policy cannot select workflow steps, change team membership, grant consent, or publish code.
+    - A wait for capacity is not a failed test, a user decision, or completed work.
+    - A host binds each operation to the execution, owns its capacity inputs, and chooses exactly one admission owner.
+    - Candidate verification requires exact input identity and all required project checks.
+    - A native plugin projects the model and tool contracts; it does not own admission.

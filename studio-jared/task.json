@@ -1,0 +1,14 @@
+{
+  "task": "Replace this with the project task",
+  "harness": "codex",
+  "options": {
+    "nativeGoal": {
+      "objective": "Deliver the task as a clean, independently verifiable local change. Choose the route and keep going through routine engineering decisions.",
+      "tokenBudget": 45000,
+      "completion": "native"
+    }
+  },
+  "outcome": "A clean commit which passes the project's independently executed checks and review.",
+  "policy": "Use the chosen repository's checks and review standard. Preserve its scope, permissions and required approvals. Never claim that an unrun, stale or failed check passed. The example does not authorize pushing, merging, deploying, or granting credentials.",
+  "promptTemplateFile": "prompt.md"
+}

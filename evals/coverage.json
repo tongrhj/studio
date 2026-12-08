@@ -1,0 +1,7 @@
+{
+  "studio": ["arbitrary-verification"],
+  "studio-author-workflow": ["arbitrary-verification", "artifacts-and-pr"],
+  "studio-apply-workflow": ["distinct-executions"],
+  "studio-lead-team": ["fluid-team"],
+  "studio-orchestrate": ["recursive-progress"]
+}

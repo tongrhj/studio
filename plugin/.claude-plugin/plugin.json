@@ -1,0 +1,5 @@
+{
+  "name": "agent-studio",
+  "version": "0.1.0",
+  "description": "User-authored workflows, tasks, teams, and recursive orchestration inside native coding agents."
+}

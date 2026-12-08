@@ -1,0 +1,19 @@
+{
+  "resilience": {
+    "recoverAfterHostLoss": true
+  },
+  "scopeRetries": 0,
+  "scope": {
+    "base": "<exact base SHA>",
+    "afterStep": "deliver",
+    "protectedPaths": [
+      ".github/workflows"
+    ]
+  },
+  "steps": [
+    {
+      "id": "deliver",
+      "instructionFile": "steps/deliver.md"
+    }
+  ]
+}

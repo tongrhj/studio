@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+reports/
+*.html
+*.sqlite
+*.sqlite-*
+*.log
+*.pending
+coverage/

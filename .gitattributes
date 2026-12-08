@@ -1,0 +1,2 @@
+# Stored unified diffs contain intentional context-line whitespace.
+reports/local-agent-pilot/**/submission.patch -whitespace
