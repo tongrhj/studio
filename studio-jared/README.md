@@ -25,3 +25,7 @@ node evals/workflow-host.mjs plan.json checkout evidence-dir
 
 Studio still supports [explicit deterministic gates](../../docs/workflow-recovery.md#project-verification-as-a-workflow-gate)
 for workflows whose authors want them. They are not part of this example.
+
+For a failed check independently reproduced on the base, see
+[Baseline repair handoff](baseline-repair/README.md). The PR team can advance
+its own checks while the separate team investigates the baseline.
